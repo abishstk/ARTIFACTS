@@ -1,0 +1,202 @@
+ARTIFACT LINKS
+Updated: 22 December 2026
+
+"Opens for" says who can open the link.
+
+INF-MIGRATA (20)
+========================================
+
+1. INF-MIGRATA platform showcase
+   https://claude.ai/artifact/7HyrA8grUeCoYri81uVR24
+   Opens for: Only me
+
+2. New Migration Test Inputs
+   https://claude.ai/artifact/X3AJaZpvZf1aBFGwAr8wAi
+   Opens for: Public
+
+3. INF-MIGRATA platform handbook
+   https://claude.ai/artifact/JT6weTKtGsq92fujho9jDG
+   Opens for: Public
+
+4. INF-MIGRATA interactive architecture
+   https://claude.ai/artifact/HDjVhYZXPcbDHhZtWViJkd
+   Opens for: Public
+
+5. INF-MIGRATA platform workflow
+   https://claude.ai/artifact/5HbqvMtTbYemn3gTBBoMfZ
+   Opens for: My organization
+
+6. INF-MIGRATA codebase map
+   https://claude.ai/artifact/PrtqoqpYKyZBffqTE3r6sr
+   Opens for: Public
+
+7. INF-MIGRATA capability assessment
+   https://claude.ai/artifact/KPiGicZkfJkmCQa2B8pAbG
+   Opens for: Check in Claude
+
+8. INF-MIGRATA capability assessment: leadership briefing
+   https://claude.ai/artifact/WK3eT9cwEknj5AHZ9eZRNz
+   Opens for: Check in Claude
+
+9. INF-MIGRATA Platform Test Report
+   https://claude.ai/artifact/R5K9exU3xTz6JF54L9cXBc
+   Opens for: Public
+
+10. Explainable Confidence and Target Framework Alignment: Design
+   https://claude.ai/artifact/CmmTqyzhtW9sczm53wceo6
+   Opens for: Check in Claude
+
+11. INF-MIGRATA User Guide
+   https://claude.ai/artifact/FPDznAFS3uEze3LcfQidSL
+   Opens for: Public
+
+12. INF-MIGRATA Portal Buttons
+   https://claude.ai/artifact/TAuNB2T9MoVzZLv6NU4r4T
+   Opens for: Public
+
+13. INF-MIGRATA Portal, November 2026
+   https://claude.ai/artifact/QGMTdoKQpaXNQk2TXXaq6v
+   Opens for: Public
+
+14. INF-MIGRATA Platform Guide
+   https://claude.ai/artifact/5DRAkQzGNPprxag92gjrQR
+   Opens for: Public
+
+15. INF-MIGRATA Client One-Pager
+   https://claude.ai/artifact/8QrvzoxSc3nz79bnfpZeXY
+   Opens for: Only me
+
+16. INF-MIGRATA Field Guide
+   https://claude.ai/artifact/7k9bRrLvpx1gx4FAyFof9j
+   Opens for: Public
+
+17. INF-MIGRATA Platform Dossier
+   https://claude.ai/artifact/6q7kGV3SdArhbTFR8tLvne
+   Opens for: Public
+
+18. INF-MIGRATA Gap Analysis
+   https://claude.ai/artifact/GLXA5nigdBF6UgYhXZ5G3v
+   Opens for: Public
+
+19. INF-MIGRATA Platform Report
+   https://claude.ai/artifact/7TeuWWAhAsVAWqvkmGbyzL
+   Opens for: Public
+
+20. INF-MIGRATA Portal
+   https://claude.ai/artifact/MVjgbNzk2hAmexkfUNbzR9
+   Opens for: Check in Claude
+
+OTHER PROJECTS (28)
+========================================
+
+1. TestPilot AI Platform
+   https://claude.ai/artifact/KJah6fEtFFYe42WQ7yPEVg
+   Opens for: Public
+
+2. TestPilot AI
+   https://claude.ai/artifact/RqXCHeZMxtwUKYBeHV9R29
+   Opens for: Public
+
+3. TestPilot AI: User Guide
+   https://claude.ai/artifact/QE4LVPAEm4vxHDC8PDDujt
+   Opens for: Only me
+
+4. SENZAI Preflight: Work Split and Learning Plan
+   https://claude.ai/artifact/7VFP9mPeNBxJTL7wtbLUAG
+   Opens for: Only me
+
+5. SENZAI Preflight: Final Tech Stack and Compliance Build Guideline
+   https://claude.ai/artifact/XwBzHrQQixpWrs2JP2zNqj
+   Opens for: Public
+
+6. Assess Page Loader
+   https://claude.ai/artifact/2ikW5CTqWXX8mqJjEFu4Zh
+   Opens for: My organization
+
+7. SenzX Foundry
+   https://claude.ai/artifact/BLTMhJmJeKHoF2JzmiRsGp
+   Opens for: Only me
+
+8. FitAgent Project Overview
+   https://claude.ai/artifact/BaHC2BUwr9hKopcAu6o4C8
+   Opens for: Public
+
+9. Agent Attachments
+   https://claude.ai/artifact/Mt2yKXD59bRmGXi6xn4CMY
+   Opens for: Public
+
+10. Agent Wizard Redesign
+   https://claude.ai/artifact/Gs9LDmzMx6b4KBmVQYtFyW
+   Opens for: Only me
+
+11. Agent Memory Placement
+   https://claude.ai/artifact/82pRzmtjTnjeKr8XKQcHdr
+   Opens for: Public
+
+12. Workflow HITL Integration
+   https://claude.ai/artifact/MSyxS9BMvJH4CMFjiPAa22
+   Opens for: Public
+
+13. Agent HITL Guide
+   https://claude.ai/artifact/ACUQbzidBo5mFtQzNexXyH
+   Opens for: Only me
+
+14. Agent Tool Approvals
+   https://claude.ai/artifact/Gywotgyc2GtDT3eWomMZh1
+   Opens for: Public
+
+15. Agent Chat Playground
+   https://claude.ai/artifact/8QZAYknH9SMbXp4vMvXUE1
+   Opens for: Only me
+
+16. Skill Studio
+   https://claude.ai/artifact/3yZd1B99BuEevxcqPQcrVa
+   Opens for: Only me
+
+17. Demonstration-to-Skill Platform
+   https://claude.ai/artifact/GDGA6DH8HDnqEDP7KyvbjT
+   Opens for: Only me
+
+18. MP-005 Execution Orchestrator
+   https://claude.ai/artifact/GihR8Avp2aqz1sbGx3ZCWr
+   Opens for: Public
+
+19. MP-005 Execution Orchestrator: Full Test Report
+   https://claude.ai/artifact/VRokWEbtz92eTpp3uSgvwB
+   Opens for: Only me
+
+20. Orchestrator Field Guide
+   https://claude.ai/artifact/HfXpe9ebn739PzEHfbwPBp
+   Opens for: Public
+
+21. Orchestrator Review Prep
+   https://claude.ai/artifact/4EduEtn9hN1v8gqgos9rfw
+   Opens for: Only me
+
+22. Execution Orchestrator
+   https://claude.ai/artifact/7X9nHTFRj7TSK3ekVLpkka
+   Opens for: Only me
+
+23. Execution Orchestrator Handbook
+   https://claude.ai/artifact/3XM2gjKvdyRwKrsY4pcjkG
+   Opens for: Only me
+
+24. Orchestrator Road to V1
+   https://claude.ai/artifact/7bxFBgqJd58natxrCt6bCk
+   Opens for: Only me
+
+25. Orchestrator Roadmap
+   https://claude.ai/artifact/HnEb7yKbZNr2hg1BBVbbC2
+   Opens for: Only me
+
+26. Compare Run 63f1a890
+   https://claude.ai/artifact/RdmcaG2v23zLzDd1GALGdn
+   Opens for: Only me
+
+27. Legacy Agent Console
+   https://claude.ai/artifact/RECxj8UgAGAyzdUYGuMkUU
+   Opens for: People it is shared with
+
+28. Legacy Documentation Agent
+   https://claude.ai/artifact/XqrpsDVddktEKn9EyKWbt2
+   Opens for: Public
