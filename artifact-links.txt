@@ -86,7 +86,7 @@ INF-MIGRATA (20)
    https://claude.ai/artifact/MVjgbNzk2hAmexkfUNbzR9
    Opens for: Check in Claude
 
-OTHER PROJECTS (28)
+OTHER PROJECTS (29)
 ========================================
 
 1. TestPilot AI Platform
@@ -189,14 +189,18 @@ OTHER PROJECTS (28)
    https://claude.ai/artifact/HnEb7yKbZNr2hg1BBVbbC2
    Opens for: Only me
 
-26. Compare Run 63f1a890
+26. CareSource Encounter Attestation: Agent Build Plan
+   https://claude.ai/artifact/5VCTzXwPiGxay2dVRbZYuH
+   Opens for: Only me
+
+27. Compare Run 63f1a890
    https://claude.ai/artifact/RdmcaG2v23zLzDd1GALGdn
    Opens for: Only me
 
-27. Legacy Agent Console
+28. Legacy Agent Console
    https://claude.ai/artifact/RECxj8UgAGAyzdUYGuMkUU
    Opens for: People it is shared with
 
-28. Legacy Documentation Agent
+29. Legacy Documentation Agent
    https://claude.ai/artifact/XqrpsDVddktEKn9EyKWbt2
    Opens for: Public
