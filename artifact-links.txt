@@ -3,88 +3,92 @@ Updated: 22 December 2026
 
 "Opens for" says who can open the link.
 
-INF-MIGRATA (20)
+INF-MIGRATA (21)
 ========================================
 
 1. INF-MIGRATA platform showcase
    https://claude.ai/artifact/7HyrA8grUeCoYri81uVR24
    Opens for: Only me
 
-2. New Migration Test Inputs
+2. Live demo inputs
+   https://claude.ai/artifact/DqYhTFcTCzoje2qaubbozm
+   Opens for: Public
+
+3. New Migration Test Inputs
    https://claude.ai/artifact/X3AJaZpvZf1aBFGwAr8wAi
    Opens for: Public
 
-3. INF-MIGRATA platform handbook
+4. INF-MIGRATA platform handbook
    https://claude.ai/artifact/JT6weTKtGsq92fujho9jDG
    Opens for: Public
 
-4. INF-MIGRATA interactive architecture
+5. INF-MIGRATA interactive architecture
    https://claude.ai/artifact/HDjVhYZXPcbDHhZtWViJkd
    Opens for: Public
 
-5. INF-MIGRATA platform workflow
+6. INF-MIGRATA platform workflow
    https://claude.ai/artifact/5HbqvMtTbYemn3gTBBoMfZ
    Opens for: My organization
 
-6. INF-MIGRATA codebase map
+7. INF-MIGRATA codebase map
    https://claude.ai/artifact/PrtqoqpYKyZBffqTE3r6sr
    Opens for: Public
 
-7. INF-MIGRATA capability assessment
+8. INF-MIGRATA capability assessment
    https://claude.ai/artifact/KPiGicZkfJkmCQa2B8pAbG
-   Opens for: Check in Claude
+   Opens for: Public
 
-8. INF-MIGRATA capability assessment: leadership briefing
+9. INF-MIGRATA capability assessment: leadership briefing
    https://claude.ai/artifact/WK3eT9cwEknj5AHZ9eZRNz
-   Opens for: Check in Claude
+   Opens for: Public
 
-9. INF-MIGRATA Platform Test Report
+10. INF-MIGRATA Platform Test Report
    https://claude.ai/artifact/R5K9exU3xTz6JF54L9cXBc
    Opens for: Public
 
-10. Explainable Confidence and Target Framework Alignment: Design
+11. Explainable Confidence and Target Framework Alignment: Design
    https://claude.ai/artifact/CmmTqyzhtW9sczm53wceo6
-   Opens for: Check in Claude
+   Opens for: Public
 
-11. INF-MIGRATA User Guide
+12. INF-MIGRATA User Guide
    https://claude.ai/artifact/FPDznAFS3uEze3LcfQidSL
    Opens for: Public
 
-12. INF-MIGRATA Portal Buttons
+13. INF-MIGRATA Portal Buttons
    https://claude.ai/artifact/TAuNB2T9MoVzZLv6NU4r4T
    Opens for: Public
 
-13. INF-MIGRATA Portal, November 2026
+14. INF-MIGRATA Portal, November 2026
    https://claude.ai/artifact/QGMTdoKQpaXNQk2TXXaq6v
    Opens for: Public
 
-14. INF-MIGRATA Platform Guide
+15. INF-MIGRATA Platform Guide
    https://claude.ai/artifact/5DRAkQzGNPprxag92gjrQR
    Opens for: Public
 
-15. INF-MIGRATA Client One-Pager
+16. INF-MIGRATA Client One-Pager
    https://claude.ai/artifact/8QrvzoxSc3nz79bnfpZeXY
    Opens for: Only me
 
-16. INF-MIGRATA Field Guide
+17. INF-MIGRATA Field Guide
    https://claude.ai/artifact/7k9bRrLvpx1gx4FAyFof9j
    Opens for: Public
 
-17. INF-MIGRATA Platform Dossier
+18. INF-MIGRATA Platform Dossier
    https://claude.ai/artifact/6q7kGV3SdArhbTFR8tLvne
    Opens for: Public
 
-18. INF-MIGRATA Gap Analysis
+19. INF-MIGRATA Gap Analysis
    https://claude.ai/artifact/GLXA5nigdBF6UgYhXZ5G3v
    Opens for: Public
 
-19. INF-MIGRATA Platform Report
+20. INF-MIGRATA Platform Report
    https://claude.ai/artifact/7TeuWWAhAsVAWqvkmGbyzL
    Opens for: Public
 
-20. INF-MIGRATA Portal
+21. INF-MIGRATA Portal
    https://claude.ai/artifact/MVjgbNzk2hAmexkfUNbzR9
-   Opens for: Check in Claude
+   Opens for: Public
 
 OTHER PROJECTS (29)
 ========================================
